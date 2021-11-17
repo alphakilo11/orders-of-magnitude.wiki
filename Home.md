@@ -1,7 +1,7 @@
-Pillars
+# Pillars
 * Python
 * Wiki-Database
 * Pictures
-Optional
+# Optional
 * Size Comparison
 * Animation
